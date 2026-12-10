@@ -33,5 +33,6 @@ thumbs.db
 !.vscode/extensions.json
 *.sublime-workspace
 
-# backups
+# backups & locks
 *.bak
+.~*.sc.lock

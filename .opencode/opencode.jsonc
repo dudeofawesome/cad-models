@@ -1,0 +1,19 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "pcbparts": {
+        "type": "remote",
+        "url": "https://pcbparts.dev/mcp",
+      },
+      "solidcraft": {
+        "type": "local",
+        "command": ["solidcraft-cli", "mcp"],
+      },
+      "brepjs": {
+        "type": "local",
+        "command": ["npx", "-y", "--package", "brepjs-cad"],
+      },
+    },
+  },
+}
